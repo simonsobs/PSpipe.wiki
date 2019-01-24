@@ -21,6 +21,47 @@ PSPY handles most of MPI/OpenMPI features through `so_mpi.py` module. In fact, i
 
 Here, I go through a simple example on how to use `so_mpi.py`. The test script is located at https://github.com/simonsobs/PSpipe/blob/master/test/test_mc_cov.py. 
 
+You will have to first load the module, and initialize it. (MPI features are turned off by a default)
+
+```python
+from pspy import so_map, so_window, pspy_utils, so_mpi, so_mcm, so_config, so_spectra, sph_tools
+so_mpi.init(True)
+```
+Here, I would like to make an output directory, but I want to create only it once by a single machine. So I make a machine with rank=0 to create the output directory, while other machines to wait for the folder to be created by using `so_mpi.barrier()`
+
+```python
+if so_mpi.rank == 0:
+    pspy_utils.create_directory(output_dir)
+else: pass
+so_mpi.barrier()
+```
+Now, I use `nsims = 256` to compute MC covariance matrix. So we should determine how many sims each machine in MPI pool to process.  
+
+```python
+subtasks = so_mpi.taskrange(nsims-1)
+```
+Then each machine can process only the tasks which it is assinged to. \
+
+```python
+for sim_idx in subtasks:
+    if os.path.exists(output_path('spectra_lensed_ncomp%d_%04d.dat'%(ncomp,sim_idx))): continue
+    alms  = so_map.read_alm(alm_input_temp.format(sim_idx), ncomp)
+```
+
+## Running a parallized job. 
+
+You can either submit slurm batch script to SLURM queue, or just run it on an interactive node. Here is an example of a SLURM batch file (https://github.com/simonsobs/PSpipe/blob/master/test/test_mc_cov.batch). You can submit it by using the `sbatch` command.
+
+`sbatch test_mc_cov.batch`
+
+In order to run the job on an interactive mode, you will need to use `srun` command, which is similar to `mpirun`.
+
+```
+export OMP_NUM_THREADS=16
+srun -n 4 -c 16 python test_mc_cov.py
+```
+
+Here, I run four `python test_mc_cov.py` parallelly, and each run has 16 cores available.    
 
 
 
