@@ -13,4 +13,7 @@ They contain:
 
 The power spectrum pipeline is done in four different steps:
 
--Coadd the simulations together, this is done with the python script: 
+-Coadd the simulations together, this is done with the python script: combine_sims.py
+-Pre-compute window function and mode coupling matrix: sim_window_and_bbl.py
+-Compute all cross spectra of the simulations: sim_spectra.py
+-Compute all covariance matrix element: sim_covariance.py
