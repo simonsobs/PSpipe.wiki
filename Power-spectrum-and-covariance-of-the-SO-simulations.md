@@ -20,5 +20,4 @@ The power spectrum and covariance pipeline is divided in four different steps th
 
 In the following, we will describe each steps in details and how to run them on the NERSC CORI cluster.
 
-# combine_sims.py
 
