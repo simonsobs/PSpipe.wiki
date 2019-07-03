@@ -8,11 +8,13 @@ and should be ran in the folder you used for the window function and mode coupli
 
 This bit is pretty fast and can be done in interactive mode
 
+```
 salloc -N 1 -C haswell -q interactive -t 01:00:00
 
 export OMP_NUM_THREADS=64
 
 python sim_spectra.py global_sims_all.dict
+```
 
 Using the same dictionnary file as used for the mode coupling computation, you will get a bunch of signal only spectra. This will produce a bunch of spectra: 
 
@@ -32,11 +34,13 @@ Producing the signal only spectra was important because first we want to make su
 
 For this we follow the same procedure as for the signal only spectra just replacing 'global_sims_all.dict' by 'global_sims_all_noise.dict' so:
 
+```
 salloc -N 1 -C haswell -q interactive -t 01:00:00
 
 export OMP_NUM_THREADS=64
 
 python sim_spectra.py global_sims_all_noise.dict
+```
 
 and produce plot like
 
