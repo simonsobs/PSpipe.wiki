@@ -13,10 +13,10 @@ They contain:
 
 The power spectrum and covariance pipeline is divided into four different steps that should be run sequentially
 
-- combine_sims.py : Coadd the simulations together
-- sim_window_and_bbl.py : Compute window function and mode coupling matrix
-- sim_spectra.py : Compute all cross power spectra
-- sim_covariance.py : Compute all covariance matrix elements
+- combine_sims.py : coadd the simulations together
+- sim_window_and_bbl.py : compute window functions and mode coupling matrices
+- sim_spectra.py : compute all cross power spectra
+- sim_covariance.py : compute all covariance matrix elements
 
 In the following, we will describe each steps in details and how to run them on the NERSC CORI cluster.
 
