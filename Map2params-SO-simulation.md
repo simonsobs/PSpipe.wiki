@@ -9,3 +9,6 @@ They contain:
 - Noise simulations generated using the SO_noise_calculator.
 - Extra-galactic simulations generated using WebSky: https://mocks.cita.utoronto.ca/index.php/WebSky_Extragalactic_CMB_Mocks
 - Galactic simulations generated using PySM: https://github.com/bthorne93/PySM_public
+
+The power spectrum pipeline is done in four different steps:
+-Coadd the simulations together, this is done in
