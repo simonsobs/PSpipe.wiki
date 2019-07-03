@@ -11,3 +11,6 @@ This combination should take less than 30 minutes and can be done on an interact
 
 salloc -N 1 -C haswell -q interactive -t 01:00:00
 
+The outputs of the script are three folder:
+
+- combined_maps : a folder containing the combined maps, it will contain both a noiseless combination of the maps as well as two noisy splits.
