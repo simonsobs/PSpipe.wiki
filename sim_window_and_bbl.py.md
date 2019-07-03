@@ -11,7 +11,7 @@ or the submission script sufficient for lmax=5000 provided in
 https://github.com/simonsobs/PSpipe/blob/master/project/AnalyseSims/NERSC_run/MCM_PREP.sb
 
 Note that if you use the interactive node, don't forget to export: export OMP_NUM_THREADS=64
-before running the script, otherwise the job will be single-thread.
+before running the script, otherwise the job will be single-threaded and will take forever.
 
 the sim_window_and_bbl.py script is provided in : 
 
