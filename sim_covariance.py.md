@@ -15,6 +15,6 @@ A submission script is provided in
 
 https://github.com/simonsobs/PSpipe/blob/master/project/AnalyseSims/NERSC_run/COV_PREP.sb
 
-run it in the same directory as mcm and spectra
+submit it in the same directory as mcm and spectra
 
 sbatch COV_PREP.sb
