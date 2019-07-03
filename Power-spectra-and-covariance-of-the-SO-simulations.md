@@ -18,7 +18,7 @@ The power spectrum and covariance pipeline is divided into four different steps 
 - sim_spectra.py : compute all cross power spectra
 - sim_covariance.py : compute all covariance matrix elements
 
-In the following, we will describe each steps in details and how to run them on the NERSC CORI cluster.
+In the following links, we will describe each steps in details and how to run them on the NERSC CORI cluster.
 
 https://github.com/simonsobs/PSpipe/wiki/combine_sims.py
 https://github.com/simonsobs/PSpipe/wiki/sim_window_and_bbl.py
