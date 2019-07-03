@@ -1,5 +1,5 @@
 This page describes how to use the scripts in https://github.com/simonsobs/PSpipe/tree/master/project/AnalyseSims
-to get power spectra and Covariance matrices of the SO official simulations using PSpipe.
+to get power spectra and covariance matrices of the SO official simulations using PSpipe.
 
 The SO simulations are produced by Andrea Zonca using mapsims: https://github.com/simonsobs/mapsims
 
