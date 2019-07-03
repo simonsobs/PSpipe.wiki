@@ -3,7 +3,7 @@ This is done by running:
 
 python sim_window_and_bbl.py global_sims_all.dict
 
-Note that this bit of computation takes some time (for high lmax and high nside) so you won't be able to run it on an interactive node, we provide a submission script sufficient for lmax=5000 in
+Note that this bit of computation takes some time (for high lmax and high nside) so you won't probably be able to run it on an interactive node, we provide a submission script sufficient for lmax=5000 in
 
 https://github.com/simonsobs/PSpipe/blob/master/project/AnalyseSims/NERSC_run/MCM_PREP.sb
 
