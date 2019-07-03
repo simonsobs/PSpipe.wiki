@@ -1,11 +1,11 @@
-The first step is to combine the foreground and cmb simulations together this is done by running:
+The first step is to combine the foregrounds and cmb simulations together this is done by running:
 python combine_sims.py global_sims_combine.dict
 
 The dictionary file  'global_sims_combine.dict' can be found in  : https://github.com/simonsobs/PSpipe/blob/master/project/AnalyseSims/NERSC_run/global_sims_combine.dict
 
 By default, the components that would be combined are: dust + synchrotron + freefree + ame + cib + cmb + ksz + tsz
 
-This combination take approx 30 minutes and can be done on an interactive node, remember that you can ask for an interactive node on cori using:
+This combination should take less than 30 minutes and can be done on an interactive node, remember that you can ask for an interactive node on cori using:
 
 salloc -N 1 -C haswell -q interactive -t 01:00:00
 
