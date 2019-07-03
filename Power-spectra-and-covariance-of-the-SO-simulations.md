@@ -22,3 +22,4 @@ In the following links, we will describe each steps in details and how to run th
 
 https://github.com/simonsobs/PSpipe/wiki/combine_sims.py
 https://github.com/simonsobs/PSpipe/wiki/sim_window_and_bbl.py
+https://github.com/simonsobs/PSpipe/wiki/sim_spectra.py
