@@ -14,7 +14,7 @@ export OMP_NUM_THREADS=64
 
 python sim_spectra.py global_sims_all.dict
 
-Using the same dictionnary file as used for the mode coupling computation, you will get a bunch of signal only spectra.
+Using the same dictionnary file as used for the mode coupling computation, you will get a bunch of signal only spectra. This will produce a bunch of spectra: 
 
 You can plot the spectra using:
 
