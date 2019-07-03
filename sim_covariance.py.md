@@ -8,3 +8,5 @@ salloc -N 1 -C haswell -q interactive -t 01:00:00
 python sim_spectra_model.py global_sims_all_noise.dict
 
 This should run in less than 5 minutes.
+
+Then we want to compute all elements of the analytic covariance matrix, for this we will have to submit the code to the queue, since it is too long to be ran on interactive mode
