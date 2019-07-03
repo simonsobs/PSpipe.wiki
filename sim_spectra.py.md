@@ -18,7 +18,9 @@ Using the same dictionnary file as used for the mode coupling computation, you w
 
 You can plot the spectra using:
 
+```
 python sim_spectra_plot.py global_sims_all.dict
+```
 
 We will have to edit 'PATH_TO_THEORY_FILE' to the location of
 
