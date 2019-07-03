@@ -11,6 +11,10 @@ This combination should take less than 30 minutes and can be done on an interact
 
 salloc -N 1 -C haswell -q interactive -t 01:00:00
 
-The outputs of the script are three folder:
+The outputs of the script are three folders:
 
 - combined_maps : a folder containing the combined maps, it will contain both a noiseless combination of the maps for each frequency as well as two noisy splits.
+
+- survey_masks : a folder containing survey masks at each frequency.
+
+- maps_plot : plot of the combination of the maps and of the survey masks.
