@@ -14,7 +14,7 @@ https://github.com/simonsobs/PSpipe/blob/master/project/AnalyseSims/sim_window_a
 and an example of dictionary file 'global_sims_all.dict' in:
 https://github.com/simonsobs/PSpipe/blob/master/project/AnalyseSims/NERSC_run/global_sims_all.dict
 
-we will have to edit the dictionary file and specify 'PATH_TO_COMBINE_MAPS' and 'PATH_TO_BEAM'. The combined maps are the ones you just generated with combine_sims.py, the beam folder is available at:
+we will have to edit the dictionary file and specify 'PATH_TO_COMBINE_MAPS' and 'PATH_TO_BEAM', and also provide a path to the binning file you want to use. The combined maps are the ones you just generated with combine_sims.py, the beam folder is available at:
 
 https://github.com/simonsobs/PSpipe/tree/master/project/AnalyseSims/NERSC_run/beam
 
