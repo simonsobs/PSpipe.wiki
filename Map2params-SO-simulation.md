@@ -18,3 +18,4 @@ The power spectrum and covariance pipeline is done in four different steps:
 - sim_spectra.py : Compute window function and mode coupling matrix
 - sim_covariance.py : Compute all covariance matrix elements
 
+In the following, we will describe each steps in details and how to run them on the NERSC CORI cluster
