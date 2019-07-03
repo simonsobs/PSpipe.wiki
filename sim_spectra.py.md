@@ -4,7 +4,7 @@ This is done with sim_spectra.py
 
 https://github.com/simonsobs/PSpipe/blob/master/project/AnalyseSims/sim_spectra.py
 
-and should be run in the folder you used for the window function and mode coupling computation.
+and should be ran in the folder you used for the window function and mode coupling computation.
 
 This bit is pretty fast and can be done in interactive mode
 
