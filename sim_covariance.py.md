@@ -3,4 +3,8 @@ For now we will use a gaussian approximation of the covariance matrix.
 In order to construct the covariance matrix, we need first to have a model for the power spectrum. We use the signal only spectra to provide such model. This is subpart, and we should have an actual analytic model at some point.
 Anyway to get the model we run:
 
+salloc -N 1 -C haswell -q interactive -t 01:00:00
 
+python sim_spectra_model.py global_sims_all_noise.dict
+
+This should run in less than 5 minutes.
