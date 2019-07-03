@@ -4,11 +4,14 @@ This is done by running:
 python sim_window_and_bbl.py global_sims_all.dict
 
 Note that this bit of computation takes some time (for high lmax and high nside) so you can either use an interactive node:
-salloc -N 1 -C haswell -q interactive -t 02:00:00
+salloc -N 1 -C haswell -q interactive -t 03:00:00
 
 or the submission script sufficient for lmax=5000 provided in
 
 https://github.com/simonsobs/PSpipe/blob/master/project/AnalyseSims/NERSC_run/MCM_PREP.sb
+
+Note that if you use the interactive node, don't forget to export: export OMP_NUM_THREADS=64
+before running the script, otherwise the job will be single-thread.
 
 the sim_window_and_bbl.py script is provided in : 
 
