@@ -9,4 +9,12 @@ python sim_spectra_model.py global_sims_all_noise.dict
 
 This should run in less than 5 minutes.
 
-Then we want to compute all elements of the analytic covariance matrix, for this we will have to submit the code to the queue, since it is too long to be ran on interactive mode
+Then we want to compute all elements of the analytic covariance matrix, for this we will have to submit the code to the queue, since it is too long to be ran on interactive mode.
+
+A submission script is provided in
+
+https://github.com/simonsobs/PSpipe/blob/master/project/AnalyseSims/NERSC_run/COV_PREP.sb
+
+run it in the same directory as mcm and spectra
+
+sbatch COV_PREP.sb
