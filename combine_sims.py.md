@@ -17,4 +17,4 @@ The outputs of the script are three folders:
 
 - survey_masks : a folder containing survey masks at each frequency.
 
-- maps_plot : plot of the combination of the maps and of the survey masks.
+- maps_plot : plot of the combined maps and of the survey masks.
