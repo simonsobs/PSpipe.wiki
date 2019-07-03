@@ -16,10 +16,14 @@ python sim_spectra.py global_sims_all.dict
 
 Using the same dictionnary file as used for the mode coupling computation, you will get a bunch of signal only spectra.
 
-You can plot the spectra using
+You can plot the spectra using:
 
 python sim_spectra_plot.py global_sims_all.dict
 
-it will produce plot looking like
+It will produce plot looking like
 
 ![](https://github.com/simonsobs/PSpipe/blob/master/wiki_plot/example_spectra_plot_noiseless.png)
+
+Producing the signal only spectra was important because first we want to make sure they look sensible, second we want to use them for the construction of the covariance matrix. We will go back to this in the sim_covariance wiki page. For now we want to continue and now compute the cross spectra between the two noisy splits that we have generated in combine_sims.py
+
+for this we follow the same procedure as for the signal only spectra just replacing global_sims_all.dict by global_sims_all_noise.dict
