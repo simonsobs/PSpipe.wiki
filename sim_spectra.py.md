@@ -10,9 +10,7 @@ This bit is pretty fast and can be done in interactive mode
 
 ```
 salloc -N 1 -C haswell -q interactive -t 01:00:00
-
 export OMP_NUM_THREADS=64
-
 python sim_spectra.py global_sims_all.dict
 ```
 
@@ -36,9 +34,7 @@ For this we follow the same procedure as for the signal only spectra just replac
 
 ```
 salloc -N 1 -C haswell -q interactive -t 01:00:00
-
 export OMP_NUM_THREADS=64
-
 python sim_spectra.py global_sims_all_noise.dict
 ```
 
