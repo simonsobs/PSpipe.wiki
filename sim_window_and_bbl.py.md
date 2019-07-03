@@ -5,3 +5,21 @@ python sim_window_and_bbl.py global_sims_all.dict
 
 Note that this bit of computation takes some time (for high lmax and high nside) so you won't be able to run it on an interactive node, we provide a submission script sufficient for lmax=5000 in
 
+https://github.com/simonsobs/PSpipe/blob/master/project/AnalyseSims/NERSC_run/MCM_PREP.sb
+
+the sim_window_and_bbl.py script is provided in : 
+
+https://github.com/simonsobs/PSpipe/blob/master/project/AnalyseSims/sim_window_and_bbl.py
+
+and an example of dictionary file 'global_sims_all.dict' in:
+https://github.com/simonsobs/PSpipe/blob/master/project/AnalyseSims/NERSC_run/global_sims_all.dict
+
+we will have to edit the dictionary file and specify 'PATH_TO_COMBINE_MAPS' and 'PATH_TO_BEAM'. The combined maps are the ones you just generated with combine_sims.py, the beam folder is available at:
+
+https://github.com/simonsobs/PSpipe/tree/master/project/AnalyseSims/NERSC_run/beam
+
+If the code run successfully it will fill the mcm and window folder with the appropriate files.
+Here is an example of window function
+
+![](https://github.com/simonsobs/PSpipe/blob/master/wiki_plot/example_window_function.png)
+
