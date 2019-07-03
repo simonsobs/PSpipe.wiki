@@ -20,6 +20,10 @@ You can plot the spectra using:
 
 python sim_spectra_plot.py global_sims_all.dict
 
+We will have to edit 'PATH_TO_THEORY_FILE' to the location of
+
+https://github.com/simonsobs/PSpipe/blob/master/data/lensed_scalar_cls.npy
+
 It will produce plot looking like
 
 ![](https://github.com/simonsobs/PSpipe/blob/master/wiki_plot/example_spectra_plot_noiseless.png)
@@ -33,4 +37,5 @@ salloc -N 1 -C haswell -q interactive -t 01:00:00
 export OMP_NUM_THREADS=64
 
 python sim_spectra.py global_sims_all_noise.dict
+
 
