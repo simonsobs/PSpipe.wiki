@@ -21,3 +21,5 @@ The outputs of the script are three folders:
 - survey_masks : a folder containing survey masks at each frequency.
 
 - maps_plot : plot of the combined maps and of the survey masks.
+
+![](https://github.com/simonsobs/PSpipe/blob/master/wiki_plot/example_combined_map.png)
