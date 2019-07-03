@@ -4,4 +4,8 @@ The SO simulations are produced by Andrea Zonca using mapsims: https://github.co
 
 and are documented in : https://mapsims.readthedocs.io/en/latest/
 
-They contain noise simulations generated using the SO
+They contain:
+
+- Noise simulations generated using the SO_noise_calculator.
+- Extra-galactic simulations generated using WebSky: https://mocks.cita.utoronto.ca/index.php/WebSky_Extragalactic_CMB_Mocks
+- Galactic simulations generated using PySM: https://github.com/bthorne93/PySM_public
