@@ -22,4 +22,8 @@ The outputs of the script are three folders:
 
 - maps_plot : plot of the combined maps and of the survey masks.
 
+Here are examples of combined maps and survey mask
+
 ![](https://github.com/simonsobs/PSpipe/blob/master/wiki_plot/example_combined_map.png)
+
+![](https://github.com/simonsobs/PSpipe/blob/master/wiki_plot/example_survey_mask.png)
