@@ -21,6 +21,7 @@ the sim_window_and_bbl.py script is provided in :
 https://github.com/simonsobs/PSpipe/blob/master/project/AnalyseSims/sim_window_and_bbl.py
 
 and an example of dictionary file 'global_sims_all.dict' in:
+
 https://github.com/simonsobs/PSpipe/blob/master/project/AnalyseSims/NERSC_run/global_sims_all.dict
 
 You will have to edit the dictionary file and specify 'PATH_TO_COMBINE_MAPS' and 'PATH_TO_BEAM', and also provide a path to the binning file you want to use. The combined maps are the ones you just generated with combine_sims.py, the beam folder is available at:
