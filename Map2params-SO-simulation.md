@@ -1,4 +1,5 @@
-This page describes how to get power spectra and Covariance matrices of the SO official simulations using PSpipe.
+This page describes how to use the scripts in https://github.com/simonsobs/PSpipe/tree/master/project/AnalyseSims
+to get power spectra and Covariance matrices of the SO official simulations using PSpipe.
 
 The SO simulations are produced by Andrea Zonca using mapsims: https://github.com/simonsobs/mapsims
 
@@ -11,4 +12,5 @@ They contain:
 - Galactic simulations generated using PySM: https://github.com/bthorne93/PySM_public
 
 The power spectrum pipeline is done in four different steps:
--Coadd the simulations together, this is done in
+
+-Coadd the simulations together, this is done with the python script: 
