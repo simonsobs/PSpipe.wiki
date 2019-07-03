@@ -9,6 +9,9 @@ salloc -N 1 -C haswell -q interactive -t 03:00:00
 
 export OMP_NUM_THREADS=64
 
+python sim_window_and_bbl.py global_sims_all.dict
+
+
 or the submission script sufficient for lmax=5000 provided in
 
 https://github.com/simonsobs/PSpipe/blob/master/project/AnalyseSims/NERSC_run/MCM_PREP.sb
