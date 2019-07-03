@@ -38,4 +38,6 @@ export OMP_NUM_THREADS=64
 
 python sim_spectra.py global_sims_all_noise.dict
 
+and produce plot like
 
+![](https://github.com/simonsobs/PSpipe/blob/master/wiki_plot/example_spectra_plot_noisy.png)
