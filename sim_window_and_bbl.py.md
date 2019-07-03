@@ -14,9 +14,13 @@ https://github.com/simonsobs/PSpipe/blob/master/project/AnalyseSims/sim_window_a
 and an example of dictionary file 'global_sims_all.dict' in:
 https://github.com/simonsobs/PSpipe/blob/master/project/AnalyseSims/NERSC_run/global_sims_all.dict
 
-we will have to edit the dictionary file and specify 'PATH_TO_COMBINE_MAPS' and 'PATH_TO_BEAM', and also provide a path to the binning file you want to use. The combined maps are the ones you just generated with combine_sims.py, the beam folder is available at:
+You will have to edit the dictionary file and specify 'PATH_TO_COMBINE_MAPS' and 'PATH_TO_BEAM', and also provide a path to the binning file you want to use. The combined maps are the ones you just generated with combine_sims.py, the beam folder is available at:
 
 https://github.com/simonsobs/PSpipe/tree/master/project/AnalyseSims/NERSC_run/beam
+
+and an example of binning file (delta L=30) is provided in:
+
+https://github.com/simonsobs/PSpipe/blob/master/data/binningFile_400_30.dat
 
 If the code run successfully it will fill the mcm and window folder with the appropriate files.
 Here is an example of window function
