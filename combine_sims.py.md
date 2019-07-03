@@ -1,4 +1,4 @@
-The first step is to combine the foregrounds and cmb simulations together this is done by running:
+The first step is to combine the foregrounds and cmb simulations together. This is done by running:
 python combine_sims.py global_sims_combine.dict
 
 The dictionary file  'global_sims_combine.dict' can be found: https://github.com/simonsobs/PSpipe/blob/master/project/AnalyseSims/NERSC_run/global_sims_combine.dict
