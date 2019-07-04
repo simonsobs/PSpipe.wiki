@@ -21,7 +21,7 @@ The power spectrum and covariance pipeline is divided into four different steps 
 The rational for the division in 4 steps is the following:
 
 - You need to combine the simulations once per set of simulations
-- You need to compute the mode coupling matrices once for each new set of window function
+- You need to compute the mode coupling matrices once for each new set of window function (so mask/hitcount)
 - if you change simulation/window function you will have to recompute spectra
 - if you have new spectra you have to recompute the covariance
 
