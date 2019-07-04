@@ -11,7 +11,7 @@ They contain:
 - Extra-galactic simulations generated using WebSky: https://mocks.cita.utoronto.ca/index.php/WebSky_Extragalactic_CMB_Mocks
 - Galactic simulations generated using PySM: https://github.com/bthorne93/PySM_public
 
-The power spectrum and covariance pipeline is divided into four different steps that should be run sequentially
+The power spectrum and covariance pipeline is divided into four different steps that should be run sequentially (you need to have pspy installed first)
 
 - combine_sims.py : coadd the simulations together
 - sim_window_and_bbl.py : compute window functions and mode coupling matrices
