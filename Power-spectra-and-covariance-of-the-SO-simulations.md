@@ -18,6 +18,13 @@ The power spectrum and covariance pipeline is divided into four different steps 
 - sim_spectra.py : compute all cross power spectra
 - sim_covariance.py : compute all covariance matrix elements
 
+The rational for the division in 4 steps is the following:
+
+- You need to combine the simulations once per set of simulations
+- You need to compute the mode coupling matrices once for each new set of window function
+- if you change simulation/window function you will have to recompute spectra
+- if you have new spectra you have to recompute the covariance
+
 In the following links, we describe each steps in details and how to run them on the NERSC CORI cluster:
 
 https://github.com/simonsobs/PSpipe/wiki/combine_sims.py
