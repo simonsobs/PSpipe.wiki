@@ -7,7 +7,9 @@ https://github.com/simonsobs/PSpipe
 
 Then you have to download the public 2018 planck data this can be achieved by running:
 
+```
 python get_planck_data.py global.dict
+```
 
 Note that before doing so, you should specify the path to the data directory using the 'data_dir' key in global.dict.
 
