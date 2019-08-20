@@ -44,4 +44,5 @@ salloc -N 10 -C haswell -q interactive -t 2:00:00
 export OMP_NUM_THREADS=64
 python planck_sim_spectra.py global_syst.dict
 ```
+global_syst.dict is set up to generate only Planck simulation at 143 GHz, this should be enough for the illustration, it also make sure that we apply the systematic model.
 
