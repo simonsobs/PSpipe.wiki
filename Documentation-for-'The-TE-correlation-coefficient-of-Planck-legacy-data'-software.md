@@ -24,6 +24,8 @@ salloc -N 1 -C haswell -q interactive -t 2:00:00
 export OMP_NUM_THREADS=64
 python get_planck_mcm_Bbl.py global.dict
 python get_planck_spectra.py global.dict
+python model_planck_spectra.py global.dict
 ```
 
-Request a node for 2 hours, define the number of openmp threads to be 64, run the code to compute the mode coupling matrices, run the code to compute the spectra.
+Request a node for 2 hours, define the number of openmp threads to be 64, run the code to compute the mode coupling matrices, run the code to compute the spectra. The last step take the measured noise power spectra of planck, bin them to reduce scatter and spline them. The noise power spectra would be used to generate Planck simulations.
+
