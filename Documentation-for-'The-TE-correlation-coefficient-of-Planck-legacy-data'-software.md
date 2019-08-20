@@ -20,7 +20,7 @@ Now we should compute planck power spectra, to do so, we proceed in two differen
 This step can take time and should probably be ran on a computer cluster.
 Here is an example on how to do it at nersc:
 ```
-salloc -N 10 -C haswell -q interactive -t 2:00:00
+salloc -N 1 -C haswell -q interactive -t 2:00:00
 export OMP_NUM_THREADS=64
 python get_planck_mcm_Bbl.py global.dict
 python get_planck_spectra.py global.dict
