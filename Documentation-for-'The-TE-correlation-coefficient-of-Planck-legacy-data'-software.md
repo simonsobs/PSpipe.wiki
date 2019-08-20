@@ -33,4 +33,4 @@ Request a node for 2 hours, define the number of openmp threads to be 64, run th
 
 ## Systematics Robustness
 
-In this section, we will describe how to redo Figure 2 of the paper, that is how to show the robustness of the correlation coefficent against instrumental systematics.
+In this section, we will describe how to redo Figure 2 of the paper, we will use the code to demonstrate the robustness of the correlation coefficent against instrumental systematics.
