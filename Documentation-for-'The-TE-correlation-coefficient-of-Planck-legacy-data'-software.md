@@ -2,6 +2,8 @@ This folder contain documented codes used for the paper: The TE correlation coef
 
 It contains different python scripts that can be used to reproduce the analysis.
 
+## Introduction
+
 First you need to install PSPy, detailed instruction to the installation at NERSC are provided in:
 https://github.com/simonsobs/PSpipe
 
@@ -29,5 +31,5 @@ python model_planck_spectra.py global.dict
 
 Request a node for 2 hours, define the number of openmp threads to be 64, run the code to compute the mode coupling matrices, run the code to compute the spectra. The last step take the measured noise power spectra of planck, bin them to reduce scatter and spline them. The noise power spectra would be used to generate Planck simulations.
 
-## Systematics
+## Systematics Robustness
 
