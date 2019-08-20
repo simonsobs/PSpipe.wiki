@@ -38,3 +38,10 @@ First let's generate a fake beam and transfer function
 ```
 python systematic_model.py
 ```
+Now lets generate 300 simulations with these fake beam and transfer function, and compute their spectra assuming the planck instrument:
+```
+salloc -N 10 -C haswell -q interactive -t 2:00:00
+export OMP_NUM_THREADS=64
+python planck_sim_spectra.py global_syst.dict
+```
+
