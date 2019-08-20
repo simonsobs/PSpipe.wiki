@@ -1,5 +1,7 @@
-This folder contain documented codes used for the paper: The TE correlation coefficient of Planck legacy data
+This folder contain documented codes used for the paper: The TE correlation coefficient of Planck legacy data.
+
 It contains different python scripts that can be used to reproduce the analysis.
+
 First you need to install PSPy, detailed instruction to the installation at NERSC are provided in:
 https://github.com/simonsobs/PSpipe
 
