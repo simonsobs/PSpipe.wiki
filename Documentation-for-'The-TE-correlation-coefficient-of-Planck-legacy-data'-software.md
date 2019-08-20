@@ -2,7 +2,7 @@ This folder contain documented codes used for the paper: The TE correlation coef
 
 It contains different python scripts that can be used to reproduce the analysis.
 
-## Introduction
+## First steps
 
 First you need to install PSPy, detailed instruction to the installation at NERSC are provided in:
 https://github.com/simonsobs/PSpipe
@@ -34,3 +34,7 @@ Request a node for 2 hours, define the number of openmp threads to be 64, run th
 ## Systematics Robustness
 
 In this section, we will describe how to redo Figure 2 of the paper, we will use the code to demonstrate the robustness of the correlation coefficent against instrumental systematics.
+First let's generate a fake beam and transfer function
+```
+python systematic_model.py
+```
