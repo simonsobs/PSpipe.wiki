@@ -55,6 +55,10 @@ salloc -N 1 -C haswell -q interactive -t 1:00:00
 python planck_sim_analysis.py global_syst.dict
 python plot_robustness.py global_syst.dict
 ```
+<img src="https://github.com/simonsobs/PSpipe/blob/master/project/correlation_coeff/figures/robustness_143x143.pdf"  width="4200" height="4200">
+
+
+
 
 ## The bias and covariance of the correlation coefficient
 
