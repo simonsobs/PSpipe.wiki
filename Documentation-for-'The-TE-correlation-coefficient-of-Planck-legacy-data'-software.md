@@ -49,11 +49,23 @@ srun -n 10 -c 64 --cpu_bind=cores python planck_sim_spectra.py global_syst.dict
 global_syst.dict is set up to generate only Planck simulation at 143 GHz, this should be enough for the illustration, it also make sure that we apply the systematic model.
 This should create a folder: 'sim_spectra_syst' containing the spectra from the simulations.
 
-To analyse the simulation and reproduce the plot of the robustness of the correlation coefficent just run
+To analyse the simulations and reproduce the plot of the robustness of the correlation coefficent just run
 ```
 salloc -N 1 -C haswell -q interactive -t 1:00:00
 python planck_sim_analysis.py global_syst.dict
 python plot_robustness.py global_syst.dict
 ```
+
+## Cosmo Parameter dependency
+
+To reproduce the plot showing the dependency of the correlation coefficient to the choice of cosmological parameter, run
+```
+python plot_cosmo_variation.py 
+```
+If you want the same plot but now fixing the acoustic scale, change the flag use_H0=True in the code to False.
+
+
+
+
 
 
