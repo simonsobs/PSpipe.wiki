@@ -55,10 +55,11 @@ salloc -N 1 -C haswell -q interactive -t 1:00:00
 python planck_sim_analysis.py global_syst.dict
 python plot_robustness.py global_syst.dict
 ```
-<img src="https://github.com/simonsobs/PSpipe/blob/master/project/correlation_coeff/figures/robustness_143x143.pdf"  width="420" height="420">
 
+This should reproduce a plot similar to:
+https://github.com/simonsobs/PSpipe/blob/master/project/correlation_coeff/figures/robustness_143x143.pdf
 
-
+modulo the intrinsic scatter due to the randomness of the simulations.
 
 ## The bias and covariance of the correlation coefficient
 
@@ -72,6 +73,10 @@ To reproduce the plot showing the dependency of the correlation coefficient to t
 ```
 python plot_cosmo_variation.py 
 ```
+
+This should reproduce the plot:
+https://github.com/simonsobs/PSpipe/blob/master/project/correlation_coeff/figures/cosmo_dependency.pdf
+
 If you want the same plot but now fixing the acoustic scale, change the flag use_H0=True in the code to False.
 
 
