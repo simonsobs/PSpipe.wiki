@@ -56,6 +56,12 @@ python planck_sim_analysis.py global_syst.dict
 python plot_robustness.py global_syst.dict
 ```
 
+## The bias and covariance of the correlation coefficient
+
+
+
+
+
 ## Cosmo Parameter dependency
 
 To reproduce the plot showing the dependency of the correlation coefficient to the choice of cosmological parameter, run
