@@ -10,6 +10,7 @@ https://github.com/simonsobs/PSpipe
 Then you have to download the public 2018 planck data this can be achieved by running:
 
 ```
+salloc -N 1 -C haswell -q interactive -t 01:00:00
 python get_planck_data.py global.dict
 ```
 
