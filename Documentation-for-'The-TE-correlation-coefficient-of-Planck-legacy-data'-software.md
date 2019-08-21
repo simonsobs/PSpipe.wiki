@@ -1,5 +1,5 @@
-This folder contain documentation for the codes used for the paper: The TE correlation coefficient of Planck legacy data.
-
+This page contains documentation for the codes used for the paper: The TE correlation coefficient of Planck legacy data.
+The code can be found at:
 https://github.com/simonsobs/PSpipe/tree/master/project/correlation_coeff
 
 ## First steps
