@@ -61,7 +61,7 @@ https://github.com/simonsobs/PSpipe/blob/master/project/correlation_coeff/figure
 
 modulo the intrinsic scatter due to the randomness of the simulations.
 
-## The bias and covariance of the correlation coefficient
+## Bias and covariance of the correlation coefficient
 
 
 
