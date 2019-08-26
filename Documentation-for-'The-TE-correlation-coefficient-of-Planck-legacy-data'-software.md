@@ -81,6 +81,7 @@ python plot_bias_covariance.py global_syst.dict
 
 This should reproduce a plot similar to:
 https://github.com/simonsobs/PSpipe/blob/master/project/correlation_coeff/figures/bias_and_cov.pdf
+
 modulo the intrinsic scatter due to the randomness of the simulations.
 
 
@@ -93,7 +94,9 @@ python plot_planck_results.py global.dict
 python plot_planck_results_stacked.py global_syst.dict
 ```
 This should reproduce a plot similar to:
+
 https://github.com/simonsobs/PSpipe/blob/master/project/correlation_coeff/figures/planck_results_full.pdf
+
 https://github.com/simonsobs/PSpipe/blob/master/project/correlation_coeff/figures/all_cross.pdf
 
 ## Cosmo Parameter dependency
