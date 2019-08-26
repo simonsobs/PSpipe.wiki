@@ -93,7 +93,7 @@ salloc -N 1 -C haswell -q interactive -t 1:00:00
 python plot_planck_results.py global.dict
 python plot_planck_results_stacked.py global_syst.dict
 ```
-This should reproduce plots similar to:
+This should reproduce the plots:
 
 https://github.com/simonsobs/PSpipe/blob/master/project/correlation_coeff/figures/planck_results_full.pdf
 
