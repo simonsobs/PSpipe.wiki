@@ -85,15 +85,15 @@ https://github.com/simonsobs/PSpipe/blob/master/project/correlation_coeff/figure
 modulo the intrinsic scatter due to the randomness of the simulations.
 
 
-## the correlation coefficient of the planck data
+## Correlation coefficient of the Planck data
 
-Once we have the simulations and the planck spectra, we can simply plot the correlation coefficient using
+Once we have the simulations and the Planck spectra, we can simply plot the correlation coefficients using
 ```
 salloc -N 1 -C haswell -q interactive -t 1:00:00
 python plot_planck_results.py global.dict
 python plot_planck_results_stacked.py global_syst.dict
 ```
-This should reproduce a plot similar to:
+This should reproduce plots similar to:
 
 https://github.com/simonsobs/PSpipe/blob/master/project/correlation_coeff/figures/planck_results_full.pdf
 
