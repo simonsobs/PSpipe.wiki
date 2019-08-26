@@ -64,20 +64,25 @@ modulo the intrinsic scatter due to the randomness of the simulations.
 
 ## Bias and covariance of the correlation coefficient
 
-To get the bias and covariance matrix of the correlation coefficient and compare it to theoretical expectations, we need first to generate many simulations (approx 3000), we generate them interactively by bunch of 500. Change the iStart, iStop argument in global.dict to choose which bunch of simulation you want to generate (e.g iStart=0,iStop=500 then iStart=500, iStop=1000)
+To get the bias and covariance matrix of the correlation coefficient and compare it to theoretical expectations, you need first to generate many simulations (approx 3000), you can generate them interactively by bunch of 500. Change the iStart, iStop argument in global.dict to choose which bunch of simulation you want to generate (e.g iStart=0,iStop=500 then iStart=500, iStop=1000)
 ```
 salloc -N 40 -C haswell -q interactive -t 2:00:00
 export OMP_NUM_THREADS=64
 srun -n 40 -c 64 --cpu_bind=cores python planck_sim_spectra.py global.dict
 ```
 
-You then analyse the simulations and plot the comparison using 
+You can then analyse the simulations and plot the comparison using 
 
 ```
 salloc -N 1 -C haswell -q interactive -t 1:00:00
 python planck_sim_analysis.py global.dict
 python plot_bias_covariance.py global_syst.dict
 ```
+
+This should reproduce a plot similar to:
+https://github.com/simonsobs/PSpipe/blob/master/project/correlation_coeff/figures/bias_and_cov.pdf
+modulo the intrinsic scatter due to the randomness of the simulations.
+
 
 ## the correlation coefficient of the planck data
 
@@ -87,8 +92,9 @@ salloc -N 1 -C haswell -q interactive -t 1:00:00
 python plot_planck_results.py global.dict
 python plot_planck_results_stacked.py global_syst.dict
 ```
-
-
+This should reproduce a plot similar to:
+https://github.com/simonsobs/PSpipe/blob/master/project/correlation_coeff/figures/planck_results_full.pdf
+https://github.com/simonsobs/PSpipe/blob/master/project/correlation_coeff/figures/all_cross.pdf
 
 ## Cosmo Parameter dependency
 
