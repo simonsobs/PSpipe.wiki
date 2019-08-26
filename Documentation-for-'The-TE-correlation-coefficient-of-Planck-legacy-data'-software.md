@@ -64,7 +64,7 @@ modulo the intrinsic scatter due to the randomness of the simulations.
 
 ## Bias and covariance of the correlation coefficient
 
-To get the bias and covariance matrix of the correlation coefficient and compare it to theoretical expectations, we need first to generate many simulations (approx 3000), we generate them interactively by bunch of 500
+To get the bias and covariance matrix of the correlation coefficient and compare it to theoretical expectations, we need first to generate many simulations (approx 3000), we generate them interactively by bunch of 500. Change the iStart, iStop argument in global.dict to choose which bunch of simulation you want to generate (e.g iStart=0,iStop=500 then iStart=500, iStop=1000)
 ```
 salloc -N 40 -C haswell -q interactive -t 2:00:00
 export OMP_NUM_THREADS=64
