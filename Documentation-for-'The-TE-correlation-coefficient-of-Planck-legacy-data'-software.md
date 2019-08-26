@@ -64,7 +64,29 @@ modulo the intrinsic scatter due to the randomness of the simulations.
 
 ## Bias and covariance of the correlation coefficient
 
+To get the bias and covariance matrix of the correlation coefficient and compare it to theoretical expectations, we need first to generate many simulations (approx 3000), we generate them interactively by bunch of 500
+```
+salloc -N 40 -C haswell -q interactive -t 2:00:00
+export OMP_NUM_THREADS=64
+srun -n 40 -c 64 --cpu_bind=cores python planck_sim_spectra.py global.dict
+```
 
+You then analyse the simulations and plot the comparison using 
+
+```
+salloc -N 1 -C haswell -q interactive -t 1:00:00
+python planck_sim_analysis.py global.dict
+python plot_bias_covariance.py global_syst.dict
+```
+
+## the correlation coefficient of the planck data
+
+Once we have the simulations and the planck spectra, we can simply plot the correlation coefficient using
+```
+salloc -N 1 -C haswell -q interactive -t 1:00:00
+python plot_planck_results.py global.dict
+python plot_planck_results_stacked.py global_syst.dict
+```
 
 
 
