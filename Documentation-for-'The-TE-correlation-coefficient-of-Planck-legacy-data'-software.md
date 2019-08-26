@@ -38,6 +38,7 @@ Request a node for 2 hours, define the number of openmp threads to be 64, run th
 In this section, we will describe how to redo Figure 2 of the paper, we will use the code to demonstrate the robustness of the correlation coefficent against instrumental systematics.
 First let's generate a fake beam and transfer function
 ```
+salloc -N 1 -C haswell -q interactive -t 01:00:00
 python systematic_model.py
 ```
 Now lets generate 200 simulations with these fake beam and transfer function, and compute their spectra assuming the planck instrument model, on nersc that would be
