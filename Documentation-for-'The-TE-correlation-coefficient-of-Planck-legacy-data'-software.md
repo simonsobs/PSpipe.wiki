@@ -29,9 +29,10 @@ export OMP_NUM_THREADS=64
 python get_planck_mcm_Bbl.py global.dict
 python get_planck_spectra.py global.dict
 python model_planck_spectra.py global.dict
+python get_planck_theory_and_fg.py global.dict
 ```
 
-Request a node for 2 hours, define the number of openmp threads to be 64, run the code to compute the mode coupling matrices, run the code to compute the spectra. The last step take the measured noise power spectra of planck, bin them to reduce scatter and spline them. The noise power spectra will be used to generate Planck simulations.
+Request a node for 2 hours, define the number of openmp threads to be 64, run the code to compute the mode coupling matrices, run the code to compute the spectra. model_planck_spectra.py take the measured noise power spectra of planck, bin them to reduce scatter and spline them. The noise power spectra will be used to generate Planck simulations. get_planck_theory_and_fg.py generate a cls matrix containing CMB+foregrounds and will be used to generate simulations.
 
 ## Systematics Robustness
 
@@ -91,7 +92,7 @@ Once we have the simulations and the Planck spectra, we can simply plot the corr
 ```
 salloc -N 1 -C haswell -q interactive -t 1:00:00
 python plot_planck_results.py global.dict
-python plot_planck_results_stacked.py global_syst.dict
+python plot_planck_results_stacked.py global.dict
 ```
 This should reproduce the plots:
 
