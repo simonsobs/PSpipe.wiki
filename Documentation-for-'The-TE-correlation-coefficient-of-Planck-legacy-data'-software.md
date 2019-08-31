@@ -28,11 +28,15 @@ salloc -N 1 -C haswell -q interactive -t 2:00:00
 export OMP_NUM_THREADS=64
 python get_planck_mcm_Bbl.py global.dict
 python get_planck_spectra.py global.dict
+```
+
+Request a node for 2 hours, define the number of openmp threads to be 64, run the code to compute the mode coupling matrices, run the code to compute the spectra.
+
+For this project we will need to run simulations, we compute the measured noise spectra of Planck in model_planck_noise_spectra.py and we used a CMB curve + the best fit Planck foreground to construct a signal matrix in get_planck_theory_and_fg.py
+```
 python model_planck_spectra.py global.dict
 python get_planck_theory_and_fg.py global.dict
 ```
-
-Request a node for 2 hours, define the number of openmp threads to be 64, run the code to compute the mode coupling matrices, run the code to compute the spectra. model_planck_spectra.py take the measured noise power spectra of planck, bin them to reduce scatter and spline them. The noise power spectra will be used to generate Planck simulations. get_planck_theory_and_fg.py generate a cls matrix containing CMB+foregrounds and will be used to generate simulations.
 
 ## Systematics Robustness
 
