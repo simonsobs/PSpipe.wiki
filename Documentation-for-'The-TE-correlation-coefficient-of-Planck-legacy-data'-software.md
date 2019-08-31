@@ -32,7 +32,7 @@ python get_planck_spectra.py global.dict
 
 Request a node for 2 hours, define the number of openmp threads to be 64, run the code to compute the mode coupling matrices, run the code to compute the spectra.
 
-To go further we will need to run simulations, we compute the measured noise spectra of Planck in model_planck_noise_spectra.py and we used a CMB curve + the best fit Planck foreground to construct a signal matrix in get_planck_theory_and_fg.py
+To go further we will need to run simulations, we compute the measured noise spectra of Planck in model_planck_noise_spectra.py and we used a theory curve + the best fit Planck foregrounds to construct a signal matrix in get_planck_theory_and_fg.py
 ```
 python model_planck_spectra.py global.dict
 python get_planck_theory_and_fg.py global.dict
