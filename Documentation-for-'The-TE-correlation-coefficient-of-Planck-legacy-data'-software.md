@@ -3,6 +3,10 @@ This page contains documentation for the codes used for the paper: The TE correl
 The codes can be found at:
 https://github.com/simonsobs/PSpipe/tree/master/project/correlation_coeff
 
+![](https://github.com/simonsobs/PSpipe/blob/master/project/correlation_coeff/figures/flowchart.png)
+
+
+
 ## First steps
 
 First you need to install PSPy, detailed instruction to the installation at NERSC are provided in:
