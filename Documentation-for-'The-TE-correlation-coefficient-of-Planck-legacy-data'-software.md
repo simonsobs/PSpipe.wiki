@@ -99,7 +99,7 @@ modulo the intrinsic scatter due to the randomness of the simulations.
 
 ## Correlation coefficient of the Planck data
 
-For assessing the statistical properties of the Planck data, we used FFP10 planck simulations, planck released 300 sims for each split and frequency, we have downloaded them on nersc (only 100 are available publicly on nersc) and have run   
+For assessing the statistical properties of the Planck data, we used FFP10 planck simulations, planck released 300 sims for each split and frequency, we have downloaded them on nersc (since only 100 are available publicly on nersc) and have run   
 
 ```
 salloc -N 40 -C haswell -q interactive -t 2:00:00
