@@ -76,7 +76,7 @@ modulo the intrinsic scatter due to the randomness of the simulations.
 
 ## Bias and covariance of the correlation coefficient
 
-To get the bias and covariance matrix of the correlation coefficient and compare it to theoretical expectations, you need first to generate many simulations (approx 3000), you can generate them interactively by bunch of 500. Change the iStart, iStop argument in global.dict to choose which bunch of simulation you want to generate (e.g iStart=0,iStop=500 then iStart=500, iStop=1000)
+To get the bias and covariance matrix of the correlation coefficient and compare it to theoretical expectations, you need first to generate many simulations (approx 1500), you can generate them interactively by bunch of 500. Change the iStart, iStop argument in global.dict to choose which bunch of simulation you want to generate (e.g iStart=0,iStop=500 then iStart=500, iStop=1000)
 ```
 salloc -N 40 -C haswell -q interactive -t 2:00:00
 export OMP_NUM_THREADS=64
@@ -99,9 +99,18 @@ modulo the intrinsic scatter due to the randomness of the simulations.
 
 ## Correlation coefficient of the Planck data
 
-Once we have the simulations and the Planck spectra, we can simply plot the correlation coefficients using
+For assessing the statistical properties of the Planck data, we used FFP10 planck simulations, planck released 300 sims for each split and frequency, we have downloaded them on nersc (only 100 are available publicly on nersc) and have run   
+
+```
+salloc -N 40 -C haswell -q interactive -t 2:00:00
+export OMP_NUM_THREADS=64
+srun -n 40 -c 64 --cpu_bind=cores python planck_sim_spectra_ffp10.py global_ffp10.dict
+```
+
+And to analyse and plot them
 ```
 salloc -N 1 -C haswell -q interactive -t 1:00:00
+python planck_sim_analysis.py global_ffp10.dict
 python plot_planck_results.py global.dict
 python plot_planck_results_stacked.py global.dict
 ```
@@ -122,7 +131,6 @@ This should reproduce the plot:
 https://github.com/simonsobs/PSpipe/blob/master/project/correlation_coeff/figures/cosmo_dependency.pdf
 
 If you want the same plot but now fixing the acoustic scale, change the flag use_H0=True in the code to False.
-
 
 
 
