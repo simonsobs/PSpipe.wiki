@@ -116,9 +116,9 @@ python plot_planck_results_stacked.py global.dict
 ```
 This should reproduce the plots:
 
-https://github.com/simonsobs/PSpipe/blob/master/project/correlation_coeff/figures/planck_results_full.pdf
+https://github.com/simonsobs/PSpipe/blob/master/project/correlation_coeff/figures/planck_results_ffp10_diagonal.pdf
 
-https://github.com/simonsobs/PSpipe/blob/master/project/correlation_coeff/figures/all_cross.pdf
+https://github.com/simonsobs/PSpipe/blob/master/project/correlation_coeff/figures/all_cross_ffp10.pdf
 
 ## Cosmo Parameter dependency
 
@@ -131,7 +131,6 @@ This should reproduce the plot:
 https://github.com/simonsobs/PSpipe/blob/master/project/correlation_coeff/figures/cosmo_dependency.pdf
 
 If you want the same plot but now fixing the acoustic scale, change the flag use_H0=True in the code to False.
-
 
 
 
