@@ -111,8 +111,8 @@ And to analyse and plot them
 ```
 salloc -N 1 -C haswell -q interactive -t 1:00:00
 python planck_sim_analysis.py global_ffp10.dict
-python plot_planck_results.py global.dict
-python plot_planck_results_stacked.py global.dict
+python plot_planck_results.py global_ffp10.dict
+python plot_planck_results_stacked.py global_ffp10.dict
 ```
 This should reproduce the plots:
 
