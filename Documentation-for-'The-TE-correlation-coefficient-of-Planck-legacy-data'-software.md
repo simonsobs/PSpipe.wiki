@@ -14,6 +14,9 @@ The final results of the analysis are available at:
 
 https://github.com/simonsobs/PSpipe/tree/master/project/correlation_coeff/results
 
+
+We explain on how to run them at nersc, but this can be generalised to any computer cluster.
+
 ## First steps
 
 First you need to install PSPy, detailed instruction to the installation at NERSC are provided in:
@@ -32,8 +35,6 @@ Now we should compute planck power spectra, to do so, we proceed in two differen
 1) First compute the mode coupling matrices
 2) Compute the alms and the spectra
 
-This step can take time and should probably be ran on a computer cluster.
-Here is an example on how to do it at nersc:
 ```
 salloc -N 1 -C haswell -q interactive -t 2:00:00
 export OMP_NUM_THREADS=64
