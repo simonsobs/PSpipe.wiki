@@ -1,3 +1,7 @@
+
+![](https://github.com/simonsobs/PSpipe/blob/master/project/correlation_coeff/figures/flowchart.png)
+
+
 This page contains documentation for the codes used for the paper:
 
  ******The TE correlation coefficient of Planck legacy data.******
@@ -5,7 +9,6 @@ This page contains documentation for the codes used for the paper:
 The codes can be found at:
 https://github.com/simonsobs/PSpipe/tree/master/project/correlation_coeff
 
-![](https://github.com/simonsobs/PSpipe/blob/master/project/correlation_coeff/figures/flowchart.png)
 
 The final results of the analysis are available at:
 
