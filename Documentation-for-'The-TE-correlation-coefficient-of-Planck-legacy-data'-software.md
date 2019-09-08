@@ -6,7 +6,7 @@ This page contains documentation for the codes used for the paper:
 
  ******The TE correlation coefficient of Planck legacy data.******
 
-We explai, how to run them at nersc, but this can be generalised to any computer cluster.
+We explain how to run them at nersc, but this can be generalised to any computer cluster.
 
 
 The codes can be found at:
