@@ -1,0 +1,2 @@
+This page describes how to use the scripts in https://github.com/simonsobs/PSpipe/tree/master/project/AnalyseSims
+to generate simplified SO simulations and get their power spectra and covariance matrices. 
