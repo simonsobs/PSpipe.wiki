@@ -1,2 +1,2 @@
-This page describes how to use the scripts in https://github.com/simonsobs/PSpipe/tree/master/project/AnalyseSims
+This page describes how to use the scripts in https://github.com/simonsobs/PSpipe/tree/master/project/Map2params
 to generate simplified SO simulations and get their power spectra and covariance matrices. 
