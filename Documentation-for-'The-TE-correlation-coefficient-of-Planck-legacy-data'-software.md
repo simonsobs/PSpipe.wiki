@@ -18,6 +18,7 @@ The final results of the analysis are available at:
 https://github.com/simonsobs/PSpipe/tree/master/project/correlation_coeff/results
 
 
+## WARNING: This doc is deprecated, please have a look at https://github.com/simonsobs/PSpipe/project/Planck_pspy to reproduce planck spectra
 
 ## First steps
 
